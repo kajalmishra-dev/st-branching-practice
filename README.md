@@ -26,7 +26,7 @@ No framework, backend, or database is required.
 | Amir | Dashboard homepage and statistics | `home-ui` |
 | Masuma | Task Manager | `task-manager` |
 | Yohan | Task completion and progress | `task-status` |
-| Mehek | Daily Notes | `daily-notes` |
+| Mahek | Daily Notes | `daily-notes` |
 | Kajal | Dark/Light Mode | `dark-mode` |
 
 ## Branch roles
