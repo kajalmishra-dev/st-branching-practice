@@ -1,4 +1,4 @@
-/* KAJAL — feature/dark-mode: switch and remember the selected theme. */
+/* KAJAL - feature/dark-mode: switch and remember the selected theme. */
 (function () {
   const KEY = "momentum.theme.v1";
   const button = document.getElementById("themeToggle");
