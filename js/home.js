@@ -1,4 +1,4 @@
-/* AMIR — feature/home-ui: dashboard greeting, date and overview statistics. */
+/* AMIR - feature/home-ui: dashboard greeting, date and overview statistics. */
 (function () {
   const today = new Date();
   const dateNode = document.getElementById("todayLabel");
