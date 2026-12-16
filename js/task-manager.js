@@ -1,4 +1,4 @@
-/* MASUMA — feature/task-manager: create, delete and filter tasks. */
+/* MASUMA - feature/task-manager: create, delete and filter tasks. */
 (function () {
   const app = window.MomentumApp;
   const form = document.getElementById("taskForm");
