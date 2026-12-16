@@ -1,4 +1,4 @@
-/* MEEK — feature/daily-notes: auto-save notes locally in this browser. */
+/* MEHEK - feature/daily-notes: auto-save notes locally in this browser. */
 (function () {
   const KEY = "momentum.daily-notes.v1";
   const notes = document.getElementById("dailyNotes");
