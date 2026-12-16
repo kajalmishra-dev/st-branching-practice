@@ -1,4 +1,4 @@
-/* JOHAR — feature/task-status: completion controls and visual progress ring. */
+/* YOHAN - feature/task-status: completion controls and visual progress ring. */
 (function () {
   const app = window.MomentumApp;
   const list = document.getElementById("taskList");
@@ -26,7 +26,7 @@
     document.getElementById("ringPercent").textContent = `${stats.rate}%`;
     document.getElementById("progressMessage").textContent =
       stats.total === 0 ? "Add your first task and build momentum." :
-      stats.rate === 100 ? "Amazing work — everything is complete!" :
+      stats.rate === 100 ? "Amazing work - everything is complete!" :
       stats.rate >= 50 ? "You're making great progress. Keep going!" :
       "Every completed task is a win.";
   }
