@@ -1,1 +1,112 @@
-body.dark-theme{--bg:#171827;--surface:#202235;--surface-soft:#292c41;--text:#f0f0f8;--muted:#a0a3b8;--line:#34364b;--purple:#948bff;--purple-dark:#8178ee;--purple-soft:#353253;--shadow:0 12px 34px rgba(0,0,0,.12)}body.dark-theme .focus-card{background:linear-gradient(145deg,#17162e,#35305f)}body.dark-theme .progress-ring{background:conic-gradient(var(--purple) var(--progress,0deg),#3b3d52 0deg)}body.dark-theme .priority-tag.high{background:#4a3037;color:#ffaaa0}body.dark-theme .priority-tag.medium{background:#493c2d;color:#f2c17d}body.dark-theme .priority-tag.low{background:#244438;color:#8dd5b6}body.dark-theme .delete-task:hover{background:#4a3037}body.dark-theme .stat-primary{background:linear-gradient(135deg,#655bd2,#7970e7)}
+
+/* Dark Theme */
+body.dark-theme {
+    --bg: #171827;
+    --surface: #202235;
+    --surface-soft: #292c41;
+    --text: #f0f0f8;
+    --muted: #a0a3b8;
+    --border: #34364b;
+    --line: #34364b;
+    --purple: #948bff;
+    --purple-dark: #8178ee;
+    --purple-soft: #353253;
+    --shadow: 0 12px 34px rgba(0, 0, 0, 0.12);
+}
+
+/* Light Theme */
+body.light-theme {
+    --bg: #f5f6fa;
+    --surface: #ffffff;
+    --surface-soft: #eef0f6;
+    --text: #202235;
+    --muted: #777b91;
+    --border: #dfe2eb;
+}
+
+/* Apply Theme Colors */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Cards and Sections */
+.card,
+.task-card,
+.notes-card,
+.dashboard-card {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Secondary Surfaces */
+input,
+textarea,
+select {
+    background-color: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Muted Text */
+.muted,
+.subtitle,
+small {
+    color: var(--muted);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background-color: var(--surface-soft);
+    color: var(--text);
+    transition: background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+    opacity: 0.85;
+}
+
+/* Dashboard Focus Card */
+body.dark-theme .focus-card {
+    background: linear-gradient(145deg, #17162e, #35305f);
+}
+
+/* Progress Ring */
+body.dark-theme .progress-ring {
+    background: conic-gradient(
+        var(--purple) var(--progress, 0deg),
+        #3b3d52 0deg
+    );
+}
+
+/* Priority Tags */
+body.dark-theme .priority-tag.high {
+    background: #4a3037;
+    color: #ffaaa0;
+}
+
+body.dark-theme .priority-tag.medium {
+    background: #493c2d;
+    color: #f2c17d;
+}
+
+body.dark-theme .priority-tag.low {
+    background: #244438;
+    color: #8dd5b6;
+}
+
+/* Task Actions */
+body.dark-theme .delete-task:hover {
+    background: #4a3037;
+}
+
+/* Primary Statistics */
+body.dark-theme .stat-primary {
+    background: linear-gradient(135deg, #655bd2, #7970e7);
+}
