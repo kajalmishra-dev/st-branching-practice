@@ -1,0 +1,68 @@
+
+/* Dark Theme */
+body.dark-theme {
+    --bg: #171827;
+    --surface: #202235;
+    --surface-soft: #292c41;
+    --text: #f0f0f8;
+    --muted: #a0a3b8;
+    --border: #363950;
+}
+
+/* Light Theme */
+body.light-theme {
+    --bg: #f5f6fa;
+    --surface: #ffffff;
+    --surface-soft: #eef0f6;
+    --text: #202235;
+    --muted: #777b91;
+    --border: #dfe2eb;
+}
+
+/* Apply Theme Colors */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Cards and Sections */
+.card,
+.task-card,
+.notes-card,
+.dashboard-card {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Secondary Surfaces */
+input,
+textarea,
+select {
+    background-color: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Muted Text */
+.muted,
+.subtitle,
+small {
+    color: var(--muted);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background-color: var(--surface-soft);
+    color: var(--text);
+    transition: background-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+    opacity: 0.85;
+}
