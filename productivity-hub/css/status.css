@@ -1,1 +1,31 @@
 .progress-panel{text-align:center}.progress-panel .panel-heading{text-align:left}.progress-ring-wrap{display:grid;place-items:center;padding:9px 0 5px}.progress-ring{width:154px;height:154px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--purple) 0deg,var(--purple) 0deg,#eeedf6 0deg);position:relative;transition:background .3s}.progress-ring:before{content:"";position:absolute;inset:11px;background:var(--surface);border-radius:50%}.ring-inner{position:relative;z-index:1;display:grid;gap:2px}.ring-inner strong{font:800 29px Manrope,sans-serif;letter-spacing:-1px}.ring-inner small{font-size:10px;color:var(--muted)}.progress-message{font-size:11px;color:var(--muted);margin:11px 0 17px}.progress-legend{display:flex;justify-content:center;gap:18px;color:var(--muted);font-size:9px}.progress-legend span{display:flex;align-items:center;gap:6px}.legend-dot{width:7px;height:7px;border-radius:50%;display:inline-block}.done-dot{background:var(--purple)}.todo-dot{background:#e8e7f1}
+
+/* ---------- Johar: task status polish ---------- */
+/* The ring is drawn from --progress, which task-status.js animates. */
+.progress-ring {
+  --ring-track: #eeedf6;
+  background: conic-gradient(var(--purple) var(--progress, 0deg), var(--ring-track) 0deg);
+  transition: box-shadow .3s ease;
+}
+
+/* Live counts in the legend */
+.legend-count { color: var(--text); font-weight: 700; margin-left: 2px; }
+.todo-dot { background: var(--ring-track, #e8e7f1); }
+
+/* Everything done: soft glow, plus a pulse when the last task is ticked */
+.progress-ring.is-complete { box-shadow: 0 0 0 6px var(--purple-soft); }
+.progress-ring.celebrate { animation: ring-celebrate .7s ease; }
+@keyframes ring-celebrate {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.07); }
+  70% { transform: scale(.98); }
+  100% { transform: scale(1); }
+}
+
+/* Dark mode: darker track so the ring stays readable */
+body.dark-theme .progress-ring { --ring-track: #3b3d52; }
+body.dark-theme .todo-dot { background: #3b3d52; }
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-ring, .progress-ring.celebrate { animation: none; transition: none; }
+}
